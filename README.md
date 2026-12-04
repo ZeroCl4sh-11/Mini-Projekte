@@ -17,5 +17,8 @@ doch ich habe ein fnktionierendes Programm erstellt und ich will das noch verbes
 ## Projekt fertig **27.11.2026**
 ich bin fertig mit meinem Projekt es freut mich sehr. Ich starte mit einem neuen Mini-Projekt man sieht das Programm bei der Ablage.
 
+## Projektstart Hausaufgabenplaner
+Ich möchte ein Hausaufgaben planer machen damti ich mir die zeit besser aufteilen kann also das ich nicht alles im kopf behalten muss und das wäre eine guete lösung damit ich mir so Zietbessere einteilen kann und mehr Freizeit finde und mein Kopf entlaste.
+
 
 
